@@ -1,0 +1,13 @@
+{
+  "name": "pddl-planner-extension",
+  "version": "0.1.0",
+  "description": "PDDL+LLM Adaptive Planner Extension for Pi",
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "latest",
+    "@sinclair/typebox": "^0.32.0"
+  }
+}
